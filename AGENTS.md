@@ -79,4 +79,4 @@ curl -s -H "Authorization: Bearer $MCP_STATIC_BEARER_TOKEN" \
 - `frozenLockfile = true` — commit `bun.lock` and never run `--no-frozen-lockfile` unless you have a reason.
 - `exact = true` — `bun add <pkg>` saves the version without a caret.
 
-**CVE response** — when a patch lands inside the 3-day window and you need it now, add the package to `minimumReleaseAgeExclude` in `bunfig.toml`, run `bun install`, then revert the exclude in the same diff. The git history of the override is the audit trail.
+**CVE response** — when a patch lands inside the 3-day window and you need it now, add the package to `minimumReleaseAgeExcludes` in `bunfig.toml`, run `bun install`, then revert the exclude in the same diff. The git history of the override is the audit trail.
